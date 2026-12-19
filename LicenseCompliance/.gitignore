@@ -1,0 +1,10 @@
+# Generated configuration; contains server credentials
+licensingInfo*
+
+# Generated compliance reports
+license_report.*
+
+# Python
+__pycache__/
+*.pyc
+.venv*

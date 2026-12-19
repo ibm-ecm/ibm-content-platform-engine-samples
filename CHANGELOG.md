@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 
+## [26.0.2.0] - 2026-12-18
+
+### Added
+- Added the [Content Cortex License Compliance script project](LicenseCompliance).
+
+### Changed
+- Updated [LICENSE](LICENSE) to IBM Content Cortex v26.0.2.
+
+
 ## [26.0.1.0] - 2026-09-29
 
 ### Added
@@ -116,7 +125,8 @@ All notable changes to this project will be documented in this file.
 - Added [Javadoc](https://ibm-ecm.github.io/ibm-content-platform-engine-samples/ContentEventWebhookReceiver/) for the Content Event Webhook Receiver sample application project to the [docs](docs) folder
 - Enabled [Github Pages](https://pages.github.com/) on the samples repository.
 
-[unreleased]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/compare/v26.0.1.0...HEAD
+[unreleased]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/compare/v26.0.2.0...HEAD
+[26.0.2.0]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/releases/tag/v26.0.2.0
 [26.0.1.0]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/releases/tag/v26.0.1.0
 [26.0.0.0]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/releases/tag/v26.0.0.0
 [5.7.0.0]: https://github.com/ibm-ecm/ibm-content-platform-engine-samples/releases/tag/v5.7.0.0

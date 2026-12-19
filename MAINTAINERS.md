@@ -8,3 +8,5 @@
     - Anh Tran - anh.tran1@ibm.com
   - [**Content Cortex MCP Server Resource samples**](MCP-Server-Resources)
     - Rytham Dawar - rytham.dawar@ibm.com
+  - [**Content Cortex License Compliance script**](LicenseCompliance)
+    - Sebastian Cusianovic - cusianovic@ibm.com

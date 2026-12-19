@@ -35,6 +35,7 @@ text, as publicly visible, whichever copy you are working in.
 | `ClamAVContentValidator/` | Content validation sample using ClamAV |
 | `TextIndexingPreprocessor/` | Text indexing preprocessor sample |
 | `MCP-Server-Resources/` | MCP server resources |
+| `LicenseCompliance/` | Python CLI (`license.py`) that checks monthly content operation usage from UMS or ILMT servers against license entitlements |
 | `MustGather/` | Diagnostic collection |
 | `docs/` | Documentation published through GitHub Pages. Currently holds the Javadoc for the Content Event Webhook Receiver sample in `docs/ContentEventWebhookReceiver/`; other samples can add their own subdirectory in the future |
 
